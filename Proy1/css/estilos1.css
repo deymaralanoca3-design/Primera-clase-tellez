@@ -1,0 +1,25 @@
+body{
+    background-color: #000000;
+    color: white;
+}  
+h1{
+    background-color: black;
+    color: white;
+}
+img{
+    width: 200px;
+    height: 100px;
+}
+.medio{
+    background-color: yellow;
+    font-size: large;
+    color:green ;
+}
+.top{
+    background-color: red;
+    color: yellow;
+}
+.end{
+     background-color: green;
+    color: red;   
+}
